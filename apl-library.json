@@ -1,0 +1,20 @@
+{
+  "name": "storage3",
+  "package": "storage3",
+  "version": "1.0.0",
+  "title": "مكتبة storage3 — مكتبة storage3 للغة APL للغة APL",
+  "description": "مكتبة storage3 للغة APL. كلمات عربية للغة APL تلف حزمة storage3.",
+  "entry": "storage3_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "storage3"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "storage3"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-storage3"
+}
