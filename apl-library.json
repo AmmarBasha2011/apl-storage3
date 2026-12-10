@@ -3,7 +3,7 @@
  "package": "storage3",
  "version": "1.0.0",
  "title": "مكتبة storage3 للغة APL",
- "description": "مكتبة storage3 للغة APL. كلمات عربية للغة APL تلف حزمة storage3.",
+ "description": "تخزين ملفات Supabase بأسماء عربية: الحزم والروابط الموقّعة.",
  "entry": "storage3_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
