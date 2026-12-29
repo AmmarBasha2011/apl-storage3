@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة storage3 للغة APL
 
 مكتبة storage3 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `storage3`.
